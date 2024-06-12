@@ -8,3 +8,12 @@ Edges represent the boundaries between different objects or region in an Image. 
 
 **Contour**
 Contour are curves joining of all continuous points along the boundary that has same color or intensity. They often used to identify the boundary and the shape of the object within the image.
+* Contours are continue curves that connect all the points along the boundary of an object.
+* Detecting contour involves following the boundaries of an objects in the binary image. The image has to be thresholded to black and white.
+* Contour are represented as list of points.
+* It is used for object recognition, shape analysis and segmentation.
+
+> Note: Edges are local properties of an image representing high intensity changes , while contours are global properties representing the boundaries of an Images.
+
+
+
