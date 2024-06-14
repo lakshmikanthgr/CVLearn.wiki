@@ -1,4 +1,4 @@
-**Edges** 
+## Edges
 Edges represent the boundaries between different objects or region in an Image. Edges detected based on observing the changes in the color intensity and brightness within the Image.
 
 * Edge is location of the image where color or intensity change.
@@ -6,7 +6,7 @@ Edges represent the boundaries between different objects or region in an Image. 
 * Edges are represented as a set of connected pixels that have high intensity.
 * This is used for object detection or segmentation and feature extraction.
 
-**Contour**
+## Contour
 Contour are curves joining of all continuous points along the boundary that has same color or intensity. They often used to identify the boundary and the shape of the object within the image.
 * Contours are continue curves that connect all the points along the boundary of an object.
 * Detecting contour involves following the boundaries of an objects in the binary image. The image has to be thresholded to black and white.
@@ -15,5 +15,6 @@ Contour are curves joining of all continuous points along the boundary that has 
 
 > Note: Edges are local properties of an image representing high intensity changes , while contours are global properties representing the boundaries of an Images.
 
-
+## Masks
+Masking is process of creating a binary image where pixels with in a specified range to set to one value(usually white or 255) and all other pixels are set to another value(usually black 0). This binary image(mask) can then used to isolate specific parts of the original image based on color.
 
